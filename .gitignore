@@ -1,0 +1,5 @@
+evidence/
+solution_text*.txt
+__pycache__/
+.pytest_cache/
+*.pyc

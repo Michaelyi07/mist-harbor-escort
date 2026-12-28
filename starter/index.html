@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雾港护航 · MIST HARBOR</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+<main>
+<header><div class="logo"><svg width="48" height="48" viewBox="0 0 48 48"><path fill="#ffb75d" d="M24 2 44 41 24 33 4 41Z"/><path fill="#0b1d27" d="M24 13 29 31 24 28 19 31Z"/><path fill="none" stroke="#70e1ce" stroke-width="3" d="M9 45 24 39 39 45"/></svg><h1>雾港护航<small>MIST HARBOR &nbsp; / &nbsp; ESCORT</small></h1></div>
+<div class="right"><span id="mission">航区 07 &nbsp; · &nbsp; 专家</span><button id="save">导出航迹 ↓</button><button id="reset">重开 R</button></div></header>
+<section class="console">
+<div class="hud">
+<div><small>运输艇耐久</small><b id="hp">◆ ◆</b></div>
+<div><small>拦截弹</small><b id="ammo"></b></div>
+<div><small>作业模式</small><b id="mode"></b></div>
+<div><small>潮汐窗</small><b id="tide"></b></div>
+<div><small>拦截数</small><b id="kills"></b></div>
+</div>
+<div class="stage"><canvas width="1100" height="560" aria-label="雾港航道，方向键驾驶薄荷绿护送艇，点击红色来弹"></canvas>
+<div id="end" hidden><small id="code"></small><h2></h2><p id="summary"></p><button id="again">重新出航 &nbsp; R</button></div></div>
+<div class="mission"><div><strong id="notice" role="status"></strong><p id="hint"></p></div><button id="go">开始护航　↵</button></div>
+</section>
+<footer><span><kbd>↑ ↓ ← →</kbd> 驾驶</span><span><kbd>鼠标</kbd> 瞄准并点击来弹</span><span><kbd>E</kbd> 牵引 / 护航</span><span><kbd>空格</kbd> 暂停</span><span id="clock"></span></footer>
+</main><script type="module" src="app.mjs"></script></html>
