@@ -1,0 +1,26 @@
+{
+  "scene": "MIST-07",
+  "t": 0,
+  "p": {
+    "x": 164,
+    "y": 354
+  },
+  "boat": {
+    "x": 120,
+    "y": 300
+  },
+  "ammo": 9,
+  "hp": 2,
+  "mode": "escort",
+  "status": "ready",
+  "cool": 0,
+  "open": false,
+  "waiting": false,
+  "shells": [],
+  "shots": [],
+  "kills": 0,
+  "events": [],
+  "inputs": [],
+  "held": {},
+  "paused": false
+}

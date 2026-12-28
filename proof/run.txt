@@ -1,0 +1,18 @@
+2026-12-28T16:03:46.622388+08:00 Windows-10-10.0.19045-SP0 3.13.3 playwright 1.59.0 Chromium 161.0.8219.4 Node v22.23.1
+2026-12-28T16:03:47.406117+08:00 starter node serve.mjs 0 port 63264
+starter XY 164 / 352 点击 490 / 245
+2026-12-28T16:03:48.977443+08:00 reference node serve.mjs 0 port 63267
+ready status=ready t=0 hp=2 ammo=9 kills=0 mode=escort waiting=False open=False {'x': 120, 'y': 300}
+idle status=sunk t=383 hp=0 ammo=9 kills=0 mode=escort waiting=False open=False {'x': 380.4400000000026, 'y': 249.7722857142852}
+restart status=ready t=0 hp=2 ammo=9 kills=0 mode=escort waiting=False open=False {'x': 120, 'y': 300}
+salvo status=sailing t=100 hp=2 ammo=8 kills=0 mode=tow waiting=False open=False {'x': 279.99999999999983, 'y': 269.14285714285717}
+hold status=sailing t=500 hp=1 ammo=8 kills=1 mode=tow waiting=True open=False {'x': 880, 'y': 280}
+closed status=sailing t=839 hp=1 ammo=4 kills=5 mode=tow waiting=True open=False {'x': 880, 'y': 280}
+open status=sailing t=840 hp=1 ammo=4 kills=5 mode=tow waiting=False open=True {'x': 881.6, 'y': 280}
+win status=docked t=902 hp=1 ammo=4 kills=5 mode=tow waiting=False open=True {'x': 980, 'y': 280}
+resetWin status=ready t=0 hp=2 ammo=9 kills=0 mode=escort waiting=False open=False {'x': 120, 'y': 300}
+miss status=sunk t=329 hp=0 ammo=8 kills=0 mode=tow waiting=False open=False {'x': 646.400000000005, 'y': 321.81538461538617}
+resetMiss status=ready t=0 hp=2 ammo=9 kills=0 mode=escort waiting=False open=False {'x': 120, 'y': 300}
+realtime status=docked t=902 hp=2 ammo=3 kills=6 mode=tow waiting=False open=True {'x': 980, 'y': 280}
+2026-12-28T16:04:19.067395+08:00 browser errors []
+PASS

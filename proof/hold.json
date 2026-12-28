@@ -1,0 +1,129 @@
+{
+  "scene": "MIST-07",
+  "t": 500,
+  "p": {
+    "x": 884,
+    "y": 354
+  },
+  "boat": {
+    "x": 880,
+    "y": 280
+  },
+  "ammo": 8,
+  "hp": 1,
+  "mode": "tow",
+  "status": "sailing",
+  "cool": 0,
+  "open": false,
+  "waiting": true,
+  "shells": [],
+  "shots": [],
+  "kills": 1,
+  "events": [
+    {
+      "t": 0,
+      "type": "mode",
+      "mode": "tow",
+      "result": "ok",
+      "hp": 2,
+      "ammo": 9
+    },
+    {
+      "t": 60,
+      "type": "launch",
+      "id": 60,
+      "gun": "A",
+      "hp": 2,
+      "ammo": 9
+    },
+    {
+      "t": 92,
+      "type": "shot",
+      "lock": 60,
+      "x": 348,
+      "y": 354,
+      "hp": 2,
+      "ammo": 8
+    },
+    {
+      "t": 110,
+      "type": "hit",
+      "id": 60,
+      "x": 291.8495914641638,
+      "y": 187.3515385628895,
+      "hp": 2,
+      "ammo": 8
+    },
+    {
+      "t": 240,
+      "type": "launch",
+      "id": 240,
+      "gun": "B",
+      "hp": 2,
+      "ammo": 8
+    },
+    {
+      "t": 329,
+      "type": "damage",
+      "id": 240,
+      "x": 624.7635991448844,
+      "y": 323.77995042327973,
+      "hp": 1,
+      "ammo": 8
+    },
+    {
+      "t": 475,
+      "type": "hold",
+      "hp": 1,
+      "ammo": 8
+    }
+  ],
+  "inputs": [
+    {
+      "t": 0,
+      "kind": "start",
+      "result": "ok",
+      "ammo": 9,
+      "hp": 2
+    },
+    {
+      "t": 0,
+      "kind": "toggle",
+      "result": "ok",
+      "ammo": 9,
+      "hp": 2
+    },
+    {
+      "t": 0,
+      "kind": "key",
+      "key": "ArrowRight",
+      "down": true,
+      "result": "ok",
+      "ammo": 9,
+      "hp": 2
+    },
+    {
+      "t": 92,
+      "kind": "fire",
+      "x": 301.99998810425916,
+      "y": 152.00000349415777,
+      "result": "ok",
+      "ammo": 8,
+      "hp": 2
+    },
+    {
+      "t": 360,
+      "kind": "key",
+      "key": "ArrowRight",
+      "down": false,
+      "result": "ok",
+      "ammo": 8,
+      "hp": 1
+    }
+  ],
+  "held": {
+    "ArrowRight": false
+  },
+  "heading": 0,
+  "paused": true
+}

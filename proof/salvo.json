@@ -1,0 +1,105 @@
+{
+  "scene": "MIST-07",
+  "t": 100,
+  "p": {
+    "x": 364,
+    "y": 354
+  },
+  "boat": {
+    "x": 279.99999999999983,
+    "y": 269.14285714285717
+  },
+  "ammo": 8,
+  "hp": 2,
+  "mode": "tow",
+  "status": "sailing",
+  "cool": 10,
+  "open": false,
+  "waiting": false,
+  "shells": [
+    {
+      "x": 292.46322450281735,
+      "y": 166.88705058756418,
+      "id": 60,
+      "vx": -0.12098745802215226,
+      "vy": 0.992654035906437
+    }
+  ],
+  "shots": [
+    {
+      "x": 328.36811593392315,
+      "y": 284.73370855041566,
+      "vx": -0.2914477505538426,
+      "vy": -0.9565867491749535,
+      "lock": 60,
+      "life": 46
+    }
+  ],
+  "kills": 0,
+  "events": [
+    {
+      "t": 0,
+      "type": "mode",
+      "mode": "tow",
+      "result": "ok",
+      "hp": 2,
+      "ammo": 9
+    },
+    {
+      "t": 60,
+      "type": "launch",
+      "id": 60,
+      "gun": "A",
+      "hp": 2,
+      "ammo": 9
+    },
+    {
+      "t": 92,
+      "type": "shot",
+      "lock": 60,
+      "x": 348,
+      "y": 354,
+      "hp": 2,
+      "ammo": 8
+    }
+  ],
+  "inputs": [
+    {
+      "t": 0,
+      "kind": "start",
+      "result": "ok",
+      "ammo": 9,
+      "hp": 2
+    },
+    {
+      "t": 0,
+      "kind": "toggle",
+      "result": "ok",
+      "ammo": 9,
+      "hp": 2
+    },
+    {
+      "t": 0,
+      "kind": "key",
+      "key": "ArrowRight",
+      "down": true,
+      "result": "ok",
+      "ammo": 9,
+      "hp": 2
+    },
+    {
+      "t": 92,
+      "kind": "fire",
+      "x": 301.99998810425916,
+      "y": 152.00000349415777,
+      "result": "ok",
+      "ammo": 8,
+      "hp": 2
+    }
+  ],
+  "held": {
+    "ArrowRight": true
+  },
+  "heading": 0,
+  "paused": true
+}

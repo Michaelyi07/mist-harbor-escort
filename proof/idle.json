@@ -1,0 +1,75 @@
+{
+  "scene": "MIST-07",
+  "t": 383,
+  "p": {
+    "x": 164,
+    "y": 354
+  },
+  "boat": {
+    "x": 380.4400000000026,
+    "y": 249.7722857142852
+  },
+  "ammo": 9,
+  "hp": 0,
+  "mode": "escort",
+  "status": "sunk",
+  "cool": 0,
+  "open": false,
+  "waiting": false,
+  "shells": [],
+  "shots": [],
+  "kills": 0,
+  "events": [
+    {
+      "t": 60,
+      "type": "launch",
+      "id": 60,
+      "gun": "A",
+      "hp": 2,
+      "ammo": 9
+    },
+    {
+      "t": 155,
+      "type": "damage",
+      "id": 60,
+      "x": 227.02753698614458,
+      "y": 259.0986758997175,
+      "hp": 1,
+      "ammo": 9
+    },
+    {
+      "t": 240,
+      "type": "launch",
+      "id": 240,
+      "gun": "B",
+      "hp": 1,
+      "ammo": 9
+    },
+    {
+      "t": 383,
+      "type": "damage",
+      "id": 240,
+      "x": 385.1878676545246,
+      "y": 269.8930783333798,
+      "hp": 0,
+      "ammo": 9
+    },
+    {
+      "t": 383,
+      "type": "sunk",
+      "hp": 0,
+      "ammo": 9
+    }
+  ],
+  "inputs": [
+    {
+      "t": 0,
+      "kind": "start",
+      "result": "ok",
+      "ammo": 9,
+      "hp": 2
+    }
+  ],
+  "held": {},
+  "paused": false
+}
