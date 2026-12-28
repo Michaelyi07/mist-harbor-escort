@@ -3,3 +3,6 @@ solution_text*.txt
 __pycache__/
 .pytest_cache/
 *.pyc
+evidence/submit_*.py
+solution_text.txt
+*.precheck_bak_*.docx

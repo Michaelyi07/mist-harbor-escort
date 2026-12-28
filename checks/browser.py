@@ -34,7 +34,7 @@ def page(browser,url):
     p.set_default_timeout(12000)
     return p
 def shot(name):p.screenshot(path=str(out/(name+'.png')))
-def observe():return p.evaluate('voyage()')
+def observe():return json.loads(p.evaluate('JSON.stringify(voyage())'))
 def check(name):
     a=observe()
     log(name,*[str(k)+'='+str(a[k]) for k in ['status','t','hp','ammo','kills','mode','waiting','open']],a['boat'])

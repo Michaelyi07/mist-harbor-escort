@@ -31,8 +31,9 @@ export function input(L,s,a){
     else{
       const target=s.shells.filter(b=>gap(b,a)<=32).sort((b,c)=>gap(b,a)-gap(c,a))[0]
       s.ammo--;s.cool=18
-      s.shots.push({...s.p,vx:(a.x-s.p.x)/d,vy:(a.y-s.p.y)/d,lock:target?.id,life:54})
-      log(s,'shot',{lock:target?.id,x:s.p.x,y:s.p.y})
+      const lock=target?.id??null
+      s.shots.push({...s.p,vx:(a.x-s.p.x)/d,vy:(a.y-s.p.y)/d,lock,life:54})
+      log(s,'shot',{lock,x:s.p.x,y:s.p.y})
     }
     if(result!=='ok')log(s,'reject',{result})
   }

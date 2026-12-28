@@ -45,6 +45,7 @@ test('T4 cooldown, misses and ammunition floor',()=>{
     to(s,i*18);fire(s,40,390);fire(s,40,390)
   }
   assert.equal(s.ammo,0);assert.equal(s.kills,0);assert.equal(s.hp,1)
+  assert.equal(JSON.parse(JSON.stringify(s.events[0])).lock,null)
   assert.equal(s.events.filter(e=>e.type==='shot').length,9)
   assert.equal(s.inputs[2].result,'cooldown');assert.equal(s.inputs.at(-1).result,'empty')
 })
